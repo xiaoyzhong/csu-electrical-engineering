@@ -1,0 +1,13 @@
+module frequency_multiplier
+(
+	input clk,
+	 output out_clk
+);
+reg         temp_mul;
+assign      out_clk = ~(clk ^ ~temp_mul);
+
+always @(posedge out_clk)
+begin
+	temp_mul <= ~temp_mul ;
+end
+endmodule

@@ -1,0 +1,50 @@
+module alarm(
+input wire clk,
+input wire reset,
+
+input wire set_hour_h1,
+input wire set_hour_h2,
+input wire set_hour_h3,
+input wire set_hour_h4,
+
+input wire set_hour_l1,
+input wire set_hour_l2,
+input wire set_hour_l3,
+input wire set_hour_l4,
+
+input wire set_minute_h1,
+input wire set_minute_h2,
+input wire set_minute_h3,
+input wire set_minute_h4,
+
+input wire set_minute_ll,
+input wire set_minute_l2,
+input wire set_minute_l3,
+input wire set_minute_l4,
+
+input wire hour_h1,
+input wire hour_h2,
+input wire hour_h3,
+input wire hour_h4,
+
+input wire hour_l1,
+input wire hour_l2,
+input wire hour_l3,
+input wire hour_l4,
+
+input wire minute_h1,
+input wire minute_h2,
+input wire minute_h3,
+input wire minute_h4,
+
+input wire minute_ll,
+input wire minute_l2,
+input wire minute_l3,
+input wire minute_l4,
+
+output reg alarm_trigger // 闹钟触发信号
+);
+
+
+
+endmodule

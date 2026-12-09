@@ -1,0 +1,101 @@
+------------------------------------------------------------
+TimeQuest Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1200mV 85C Model Setup 'pin_name1'
+Slack : -3.596
+TNS   : -52.694
+
+Type  : Slow 1200mV 85C Model Setup 'Key_24or12'
+Slack : 0.114
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Hold 'pin_name1'
+Slack : -0.604
+TNS   : -2.653
+
+Type  : Slow 1200mV 85C Model Hold 'Key_24or12'
+Slack : 0.497
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Recovery 'pin_name1'
+Slack : -1.607
+TNS   : -11.856
+
+Type  : Slow 1200mV 85C Model Removal 'pin_name1'
+Slack : 1.583
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'pin_name1'
+Slack : -3.000
+TNS   : -56.532
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'Key_24or12'
+Slack : -3.000
+TNS   : -4.487
+
+Type  : Slow 1200mV 0C Model Setup 'pin_name1'
+Slack : -3.290
+TNS   : -46.653
+
+Type  : Slow 1200mV 0C Model Setup 'Key_24or12'
+Slack : 0.208
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Hold 'pin_name1'
+Slack : -0.700
+TNS   : -3.284
+
+Type  : Slow 1200mV 0C Model Hold 'Key_24or12'
+Slack : 0.445
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Recovery 'pin_name1'
+Slack : -1.407
+TNS   : -10.168
+
+Type  : Slow 1200mV 0C Model Removal 'pin_name1'
+Slack : 1.454
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'pin_name1'
+Slack : -3.000
+TNS   : -57.477
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'Key_24or12'
+Slack : -3.000
+TNS   : -4.487
+
+Type  : Fast 1200mV 0C Model Setup 'pin_name1'
+Slack : -1.255
+TNS   : -14.069
+
+Type  : Fast 1200mV 0C Model Setup 'Key_24or12'
+Slack : 0.626
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Hold 'pin_name1'
+Slack : -0.325
+TNS   : -1.107
+
+Type  : Fast 1200mV 0C Model Hold 'Key_24or12'
+Slack : 0.208
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Recovery 'pin_name1'
+Slack : -0.154
+TNS   : -0.814
+
+Type  : Fast 1200mV 0C Model Removal 'pin_name1'
+Slack : 0.671
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'pin_name1'
+Slack : -3.000
+TNS   : -45.128
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'Key_24or12'
+Slack : -3.000
+TNS   : -4.194
+
+------------------------------------------------------------

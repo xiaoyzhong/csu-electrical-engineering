@@ -1,0 +1,707 @@
+// Copyright (C) 1991-2013 Altera Corporation
+// Your use of Altera Corporation's design tools, logic functions 
+// and other software and tools, and its AMPP partner logic 
+// functions, and any output files from any of the foregoing 
+// (including device programming or simulation files), and any 
+// associated documentation or information are expressly subject 
+// to the terms and conditions of the Altera Program License 
+// Subscription Agreement, Altera MegaCore Function License 
+// Agreement, or other applicable license agreement, including, 
+// without limitation, that your use is for the sole purpose of 
+// programming logic devices manufactured by Altera and sold by 
+// Altera or its authorized distributors.  Please refer to the 
+// applicable agreement for further details.
+
+// *****************************************************************************
+// This file contains a Verilog test bench with test vectors .The test vectors  
+// are exported from a vector file in the Quartus Waveform Editor and apply to  
+// the top level entity of the current Quartus project .The user can use this   
+// testbench to simulate his design using a third-party simulation tool .       
+// *****************************************************************************
+// Generated on "02/27/2025 20:07:14"
+                                                                        
+// Verilog Self-Checking Test Bench (with test vectors) for design :    clock
+// 
+// Simulation tool : 3rd Party
+// 
+
+`timescale 1 ps/ 1 ps
+module clock_vlg_sample_tst(
+	Key_24or12,
+	Key_Reset_Second,
+	Key_Set_Menutes,
+	Key_SetHour,
+	Key_SetWeek,
+	pin_name1,
+	sampler_tx
+);
+input  Key_24or12;
+input  Key_Reset_Second;
+input  Key_Set_Menutes;
+input  Key_SetHour;
+input  Key_SetWeek;
+input  pin_name1;
+output sampler_tx;
+
+reg sample;
+time current_time;
+always @(Key_24or12 or Key_Reset_Second or Key_Set_Menutes or Key_SetHour or Key_SetWeek or pin_name1)
+                                                                                
+begin                                                 
+ if ($realtime > 0)                                   
+ begin                                                
+	if ($realtime == 0 || $realtime != current_time)  
+	begin									          
+		if (sample === 1'bx)                          
+			sample = 0;                               
+		else                                          
+			sample = ~sample;                         
+	end										          
+	current_time = $realtime;					      
+ end                                                  
+end                                                   
+
+assign sampler_tx = sample;
+endmodule
+
+module clock_vlg_check_tst (
+	Alarm_trigger,
+	H_hA,
+	H_hB,
+	H_hC,
+	H_hD,
+	H_hE,
+	H_hF,
+	H_hG,
+	H_hH,
+	H_hI,
+	H_hJ,
+	H_hK,
+	H_hL,
+	H_hM,
+	H_hN,
+	HIGH_OUT,
+	LOW_OUT,
+	min_1,
+	min_2,
+	min_3,
+	min_4,
+	min_5,
+	min_6,
+	min_7,
+	min_8,
+	sec_1,
+	sec_2,
+	sec_3,
+	sec_4,
+	sec_5,
+	sec_6,
+	sec_7,
+	sec_8,
+	TEST,
+	W_A,
+	W_B,
+	W_C,
+	W_D,
+	W_E,
+	W_F,
+	W_G,
+	sampler_rx
+);
+input  Alarm_trigger;
+input  H_hA;
+input  H_hB;
+input  H_hC;
+input  H_hD;
+input  H_hE;
+input  H_hF;
+input  H_hG;
+input  H_hH;
+input  H_hI;
+input  H_hJ;
+input  H_hK;
+input  H_hL;
+input  H_hM;
+input  H_hN;
+input  HIGH_OUT;
+input  LOW_OUT;
+input  min_1;
+input  min_2;
+input  min_3;
+input  min_4;
+input  min_5;
+input  min_6;
+input  min_7;
+input  min_8;
+input  sec_1;
+input  sec_2;
+input  sec_3;
+input  sec_4;
+input  sec_5;
+input  sec_6;
+input  sec_7;
+input  sec_8;
+input  TEST;
+input  W_A;
+input  W_B;
+input  W_C;
+input  W_D;
+input  W_E;
+input  W_F;
+input  W_G;
+input sampler_rx;
+
+reg  Alarm_trigger_expected;
+reg  H_hA_expected;
+reg  H_hB_expected;
+reg  H_hC_expected;
+reg  H_hD_expected;
+reg  H_hE_expected;
+reg  H_hF_expected;
+reg  H_hG_expected;
+reg  H_hH_expected;
+reg  H_hI_expected;
+reg  H_hJ_expected;
+reg  H_hK_expected;
+reg  H_hL_expected;
+reg  H_hM_expected;
+reg  H_hN_expected;
+reg  HIGH_OUT_expected;
+reg  LOW_OUT_expected;
+reg  min_1_expected;
+reg  min_2_expected;
+reg  min_3_expected;
+reg  min_4_expected;
+reg  min_5_expected;
+reg  min_6_expected;
+reg  min_7_expected;
+reg  min_8_expected;
+reg  sec_1_expected;
+reg  sec_2_expected;
+reg  sec_3_expected;
+reg  sec_4_expected;
+reg  sec_5_expected;
+reg  sec_6_expected;
+reg  sec_7_expected;
+reg  sec_8_expected;
+reg  TEST_expected;
+reg  W_A_expected;
+reg  W_B_expected;
+reg  W_C_expected;
+reg  W_D_expected;
+reg  W_E_expected;
+reg  W_F_expected;
+reg  W_G_expected;
+
+reg  Alarm_trigger_prev;
+reg  H_hA_prev;
+reg  H_hB_prev;
+reg  H_hC_prev;
+reg  H_hD_prev;
+reg  H_hE_prev;
+reg  H_hF_prev;
+reg  H_hG_prev;
+reg  H_hH_prev;
+reg  H_hI_prev;
+reg  H_hJ_prev;
+reg  H_hK_prev;
+reg  H_hL_prev;
+reg  H_hM_prev;
+reg  H_hN_prev;
+reg  HIGH_OUT_prev;
+reg  LOW_OUT_prev;
+reg  min_1_prev;
+reg  min_2_prev;
+reg  min_3_prev;
+reg  min_4_prev;
+reg  min_5_prev;
+reg  min_6_prev;
+reg  min_7_prev;
+reg  min_8_prev;
+reg  sec_1_prev;
+reg  sec_2_prev;
+reg  sec_3_prev;
+reg  sec_4_prev;
+reg  sec_5_prev;
+reg  sec_6_prev;
+reg  sec_7_prev;
+reg  sec_8_prev;
+reg  TEST_prev;
+reg  W_A_prev;
+reg  W_B_prev;
+reg  W_C_prev;
+reg  W_D_prev;
+reg  W_E_prev;
+reg  W_F_prev;
+reg  W_G_prev;
+
+reg  min_1_expected_prev;
+reg  sec_1_expected_prev;
+reg  sec_2_expected_prev;
+reg  sec_3_expected_prev;
+reg  sec_4_expected_prev;
+reg  sec_5_expected_prev;
+reg  sec_6_expected_prev;
+reg  sec_7_expected_prev;
+reg  sec_8_expected_prev;
+
+reg  last_min_1_exp;
+reg  last_sec_1_exp;
+reg  last_sec_2_exp;
+reg  last_sec_3_exp;
+reg  last_sec_4_exp;
+reg  last_sec_5_exp;
+reg  last_sec_6_exp;
+reg  last_sec_7_exp;
+reg  last_sec_8_exp;
+
+reg trigger;
+
+integer i;
+integer nummismatches;
+
+reg [1:41] on_first_change ;
+
+
+initial
+begin
+trigger = 0;
+i = 0;
+nummismatches = 0;
+on_first_change = 41'b1;
+end
+
+// update real /o prevs
+
+always @(trigger)
+begin
+	Alarm_trigger_prev = Alarm_trigger;
+	H_hA_prev = H_hA;
+	H_hB_prev = H_hB;
+	H_hC_prev = H_hC;
+	H_hD_prev = H_hD;
+	H_hE_prev = H_hE;
+	H_hF_prev = H_hF;
+	H_hG_prev = H_hG;
+	H_hH_prev = H_hH;
+	H_hI_prev = H_hI;
+	H_hJ_prev = H_hJ;
+	H_hK_prev = H_hK;
+	H_hL_prev = H_hL;
+	H_hM_prev = H_hM;
+	H_hN_prev = H_hN;
+	HIGH_OUT_prev = HIGH_OUT;
+	LOW_OUT_prev = LOW_OUT;
+	min_1_prev = min_1;
+	min_2_prev = min_2;
+	min_3_prev = min_3;
+	min_4_prev = min_4;
+	min_5_prev = min_5;
+	min_6_prev = min_6;
+	min_7_prev = min_7;
+	min_8_prev = min_8;
+	sec_1_prev = sec_1;
+	sec_2_prev = sec_2;
+	sec_3_prev = sec_3;
+	sec_4_prev = sec_4;
+	sec_5_prev = sec_5;
+	sec_6_prev = sec_6;
+	sec_7_prev = sec_7;
+	sec_8_prev = sec_8;
+	TEST_prev = TEST;
+	W_A_prev = W_A;
+	W_B_prev = W_B;
+	W_C_prev = W_C;
+	W_D_prev = W_D;
+	W_E_prev = W_E;
+	W_F_prev = W_F;
+	W_G_prev = W_G;
+end
+
+// update expected /o prevs
+
+always @(trigger)
+begin
+	min_1_expected_prev = min_1_expected;
+	sec_1_expected_prev = sec_1_expected;
+	sec_2_expected_prev = sec_2_expected;
+	sec_3_expected_prev = sec_3_expected;
+	sec_4_expected_prev = sec_4_expected;
+	sec_5_expected_prev = sec_5_expected;
+	sec_6_expected_prev = sec_6_expected;
+	sec_7_expected_prev = sec_7_expected;
+	sec_8_expected_prev = sec_8_expected;
+end
+
+
+
+// expected sec_1
+initial
+begin
+	sec_1_expected = 1'bX;
+end 
+
+// expected sec_2
+initial
+begin
+	sec_2_expected = 1'bX;
+end 
+
+// expected sec_3
+initial
+begin
+	sec_3_expected = 1'bX;
+end 
+
+// expected sec_4
+initial
+begin
+	sec_4_expected = 1'bX;
+end 
+
+// expected sec_5
+initial
+begin
+	sec_5_expected = 1'bX;
+end 
+
+// expected sec_6
+initial
+begin
+	sec_6_expected = 1'bX;
+end 
+
+// expected sec_7
+initial
+begin
+	sec_7_expected = 1'bX;
+end 
+
+// expected sec_8
+initial
+begin
+	sec_8_expected = 1'bX;
+end 
+
+// expected min_1
+initial
+begin
+	min_1_expected = 1'bX;
+end 
+// generate trigger
+always @(Alarm_trigger_expected or Alarm_trigger or H_hA_expected or H_hA or H_hB_expected or H_hB or H_hC_expected or H_hC or H_hD_expected or H_hD or H_hE_expected or H_hE or H_hF_expected or H_hF or H_hG_expected or H_hG or H_hH_expected or H_hH or H_hI_expected or H_hI or H_hJ_expected or H_hJ or H_hK_expected or H_hK or H_hL_expected or H_hL or H_hM_expected or H_hM or H_hN_expected or H_hN or HIGH_OUT_expected or HIGH_OUT or LOW_OUT_expected or LOW_OUT or min_1_expected or min_1 or min_2_expected or min_2 or min_3_expected or min_3 or min_4_expected or min_4 or min_5_expected or min_5 or min_6_expected or min_6 or min_7_expected or min_7 or min_8_expected or min_8 or sec_1_expected or sec_1 or sec_2_expected or sec_2 or sec_3_expected or sec_3 or sec_4_expected or sec_4 or sec_5_expected or sec_5 or sec_6_expected or sec_6 or sec_7_expected or sec_7 or sec_8_expected or sec_8 or TEST_expected or TEST or W_A_expected or W_A or W_B_expected or W_B or W_C_expected or W_C or W_D_expected or W_D or W_E_expected or W_E or W_F_expected or W_F or W_G_expected or W_G)
+begin
+	trigger <= ~trigger;
+end
+
+always @(posedge sampler_rx or negedge sampler_rx)
+begin
+`ifdef debug_tbench
+	$display("Scanning pattern %d @time = %t",i,$realtime );
+	i = i + 1;
+	$display("| expected Alarm_trigger = %b | expected H_hA = %b | expected H_hB = %b | expected H_hC = %b | expected H_hD = %b | expected H_hE = %b | expected H_hF = %b | expected H_hG = %b | expected H_hH = %b | expected H_hI = %b | expected H_hJ = %b | expected H_hK = %b | expected H_hL = %b | expected H_hM = %b | expected H_hN = %b | expected HIGH_OUT = %b | expected LOW_OUT = %b | expected min_1 = %b | expected min_2 = %b | expected min_3 = %b | expected min_4 = %b | expected min_5 = %b | expected min_6 = %b | expected min_7 = %b | expected min_8 = %b | expected sec_1 = %b | expected sec_2 = %b | expected sec_3 = %b | expected sec_4 = %b | expected sec_5 = %b | expected sec_6 = %b | expected sec_7 = %b | expected sec_8 = %b | expected TEST = %b | expected W_A = %b | expected W_B = %b | expected W_C = %b | expected W_D = %b | expected W_E = %b | expected W_F = %b | expected W_G = %b | ",Alarm_trigger_expected_prev,H_hA_expected_prev,H_hB_expected_prev,H_hC_expected_prev,H_hD_expected_prev,H_hE_expected_prev,H_hF_expected_prev,H_hG_expected_prev,H_hH_expected_prev,H_hI_expected_prev,H_hJ_expected_prev,H_hK_expected_prev,H_hL_expected_prev,H_hM_expected_prev,H_hN_expected_prev,HIGH_OUT_expected_prev,LOW_OUT_expected_prev,min_1_expected_prev,min_2_expected_prev,min_3_expected_prev,min_4_expected_prev,min_5_expected_prev,min_6_expected_prev,min_7_expected_prev,min_8_expected_prev,sec_1_expected_prev,sec_2_expected_prev,sec_3_expected_prev,sec_4_expected_prev,sec_5_expected_prev,sec_6_expected_prev,sec_7_expected_prev,sec_8_expected_prev,TEST_expected_prev,W_A_expected_prev,W_B_expected_prev,W_C_expected_prev,W_D_expected_prev,W_E_expected_prev,W_F_expected_prev,W_G_expected_prev);
+	$display("| real Alarm_trigger = %b | real H_hA = %b | real H_hB = %b | real H_hC = %b | real H_hD = %b | real H_hE = %b | real H_hF = %b | real H_hG = %b | real H_hH = %b | real H_hI = %b | real H_hJ = %b | real H_hK = %b | real H_hL = %b | real H_hM = %b | real H_hN = %b | real HIGH_OUT = %b | real LOW_OUT = %b | real min_1 = %b | real min_2 = %b | real min_3 = %b | real min_4 = %b | real min_5 = %b | real min_6 = %b | real min_7 = %b | real min_8 = %b | real sec_1 = %b | real sec_2 = %b | real sec_3 = %b | real sec_4 = %b | real sec_5 = %b | real sec_6 = %b | real sec_7 = %b | real sec_8 = %b | real TEST = %b | real W_A = %b | real W_B = %b | real W_C = %b | real W_D = %b | real W_E = %b | real W_F = %b | real W_G = %b | ",Alarm_trigger_prev,H_hA_prev,H_hB_prev,H_hC_prev,H_hD_prev,H_hE_prev,H_hF_prev,H_hG_prev,H_hH_prev,H_hI_prev,H_hJ_prev,H_hK_prev,H_hL_prev,H_hM_prev,H_hN_prev,HIGH_OUT_prev,LOW_OUT_prev,min_1_prev,min_2_prev,min_3_prev,min_4_prev,min_5_prev,min_6_prev,min_7_prev,min_8_prev,sec_1_prev,sec_2_prev,sec_3_prev,sec_4_prev,sec_5_prev,sec_6_prev,sec_7_prev,sec_8_prev,TEST_prev,W_A_prev,W_B_prev,W_C_prev,W_D_prev,W_E_prev,W_F_prev,W_G_prev);
+`endif
+	if (
+		( min_1_expected_prev !== 1'bx ) && ( min_1_prev !== min_1_expected_prev )
+		&& ((min_1_expected_prev !== last_min_1_exp) ||
+			on_first_change[18])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port min_1 :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", min_1_expected_prev);
+		$display ("     Real value = %b", min_1_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[18] = 1'b0;
+		last_min_1_exp = min_1_expected_prev;
+	end
+	if (
+		( sec_1_expected_prev !== 1'bx ) && ( sec_1_prev !== sec_1_expected_prev )
+		&& ((sec_1_expected_prev !== last_sec_1_exp) ||
+			on_first_change[26])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port sec_1 :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", sec_1_expected_prev);
+		$display ("     Real value = %b", sec_1_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[26] = 1'b0;
+		last_sec_1_exp = sec_1_expected_prev;
+	end
+	if (
+		( sec_2_expected_prev !== 1'bx ) && ( sec_2_prev !== sec_2_expected_prev )
+		&& ((sec_2_expected_prev !== last_sec_2_exp) ||
+			on_first_change[27])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port sec_2 :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", sec_2_expected_prev);
+		$display ("     Real value = %b", sec_2_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[27] = 1'b0;
+		last_sec_2_exp = sec_2_expected_prev;
+	end
+	if (
+		( sec_3_expected_prev !== 1'bx ) && ( sec_3_prev !== sec_3_expected_prev )
+		&& ((sec_3_expected_prev !== last_sec_3_exp) ||
+			on_first_change[28])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port sec_3 :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", sec_3_expected_prev);
+		$display ("     Real value = %b", sec_3_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[28] = 1'b0;
+		last_sec_3_exp = sec_3_expected_prev;
+	end
+	if (
+		( sec_4_expected_prev !== 1'bx ) && ( sec_4_prev !== sec_4_expected_prev )
+		&& ((sec_4_expected_prev !== last_sec_4_exp) ||
+			on_first_change[29])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port sec_4 :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", sec_4_expected_prev);
+		$display ("     Real value = %b", sec_4_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[29] = 1'b0;
+		last_sec_4_exp = sec_4_expected_prev;
+	end
+	if (
+		( sec_5_expected_prev !== 1'bx ) && ( sec_5_prev !== sec_5_expected_prev )
+		&& ((sec_5_expected_prev !== last_sec_5_exp) ||
+			on_first_change[30])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port sec_5 :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", sec_5_expected_prev);
+		$display ("     Real value = %b", sec_5_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[30] = 1'b0;
+		last_sec_5_exp = sec_5_expected_prev;
+	end
+	if (
+		( sec_6_expected_prev !== 1'bx ) && ( sec_6_prev !== sec_6_expected_prev )
+		&& ((sec_6_expected_prev !== last_sec_6_exp) ||
+			on_first_change[31])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port sec_6 :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", sec_6_expected_prev);
+		$display ("     Real value = %b", sec_6_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[31] = 1'b0;
+		last_sec_6_exp = sec_6_expected_prev;
+	end
+	if (
+		( sec_7_expected_prev !== 1'bx ) && ( sec_7_prev !== sec_7_expected_prev )
+		&& ((sec_7_expected_prev !== last_sec_7_exp) ||
+			on_first_change[32])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port sec_7 :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", sec_7_expected_prev);
+		$display ("     Real value = %b", sec_7_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[32] = 1'b0;
+		last_sec_7_exp = sec_7_expected_prev;
+	end
+	if (
+		( sec_8_expected_prev !== 1'bx ) && ( sec_8_prev !== sec_8_expected_prev )
+		&& ((sec_8_expected_prev !== last_sec_8_exp) ||
+			on_first_change[33])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port sec_8 :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", sec_8_expected_prev);
+		$display ("     Real value = %b", sec_8_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[33] = 1'b0;
+		last_sec_8_exp = sec_8_expected_prev;
+	end
+
+	trigger <= ~trigger;
+end
+initial 
+
+begin 
+$timeformat(-12,3," ps",6);
+#1000000;
+if (nummismatches > 0)
+	$display ("%d mismatched vectors : Simulation failed !",nummismatches);
+else
+	$display ("Simulation passed !");
+$finish;
+end 
+endmodule
+
+module clock_vlg_vec_tst();
+// constants                                           
+// general purpose registers
+reg Key_24or12;
+reg Key_Reset_Second;
+reg Key_Set_Menutes;
+reg Key_SetHour;
+reg Key_SetWeek;
+reg pin_name1;
+// wires                                               
+wire Alarm_trigger;
+wire H_hA;
+wire H_hB;
+wire H_hC;
+wire H_hD;
+wire H_hE;
+wire H_hF;
+wire H_hG;
+wire H_hH;
+wire H_hI;
+wire H_hJ;
+wire H_hK;
+wire H_hL;
+wire H_hM;
+wire H_hN;
+wire HIGH_OUT;
+wire LOW_OUT;
+wire min_1;
+wire min_2;
+wire min_3;
+wire min_4;
+wire min_5;
+wire min_6;
+wire min_7;
+wire min_8;
+wire sec_1;
+wire sec_2;
+wire sec_3;
+wire sec_4;
+wire sec_5;
+wire sec_6;
+wire sec_7;
+wire sec_8;
+wire TEST;
+wire W_A;
+wire W_B;
+wire W_C;
+wire W_D;
+wire W_E;
+wire W_F;
+wire W_G;
+
+wire sampler;                             
+
+// assign statements (if any)                          
+clock i1 (
+// port map - connection between master ports and signals/registers   
+	.Alarm_trigger(Alarm_trigger),
+	.H_hA(H_hA),
+	.H_hB(H_hB),
+	.H_hC(H_hC),
+	.H_hD(H_hD),
+	.H_hE(H_hE),
+	.H_hF(H_hF),
+	.H_hG(H_hG),
+	.H_hH(H_hH),
+	.H_hI(H_hI),
+	.H_hJ(H_hJ),
+	.H_hK(H_hK),
+	.H_hL(H_hL),
+	.H_hM(H_hM),
+	.H_hN(H_hN),
+	.HIGH_OUT(HIGH_OUT),
+	.Key_24or12(Key_24or12),
+	.Key_Reset_Second(Key_Reset_Second),
+	.Key_Set_Menutes(Key_Set_Menutes),
+	.Key_SetHour(Key_SetHour),
+	.Key_SetWeek(Key_SetWeek),
+	.LOW_OUT(LOW_OUT),
+	.min_1(min_1),
+	.min_2(min_2),
+	.min_3(min_3),
+	.min_4(min_4),
+	.min_5(min_5),
+	.min_6(min_6),
+	.min_7(min_7),
+	.min_8(min_8),
+	.pin_name1(pin_name1),
+	.sec_1(sec_1),
+	.sec_2(sec_2),
+	.sec_3(sec_3),
+	.sec_4(sec_4),
+	.sec_5(sec_5),
+	.sec_6(sec_6),
+	.sec_7(sec_7),
+	.sec_8(sec_8),
+	.TEST(TEST),
+	.W_A(W_A),
+	.W_B(W_B),
+	.W_C(W_C),
+	.W_D(W_D),
+	.W_E(W_E),
+	.W_F(W_F),
+	.W_G(W_G)
+);
+
+// pin_name1
+always
+begin
+	pin_name1 = 1'b0;
+	pin_name1 = #5000 1'b1;
+	#5000;
+end 
+
+clock_vlg_sample_tst tb_sample (
+	.Key_24or12(Key_24or12),
+	.Key_Reset_Second(Key_Reset_Second),
+	.Key_Set_Menutes(Key_Set_Menutes),
+	.Key_SetHour(Key_SetHour),
+	.Key_SetWeek(Key_SetWeek),
+	.pin_name1(pin_name1),
+	.sampler_tx(sampler)
+);
+
+clock_vlg_check_tst tb_out(
+	.Alarm_trigger(Alarm_trigger),
+	.H_hA(H_hA),
+	.H_hB(H_hB),
+	.H_hC(H_hC),
+	.H_hD(H_hD),
+	.H_hE(H_hE),
+	.H_hF(H_hF),
+	.H_hG(H_hG),
+	.H_hH(H_hH),
+	.H_hI(H_hI),
+	.H_hJ(H_hJ),
+	.H_hK(H_hK),
+	.H_hL(H_hL),
+	.H_hM(H_hM),
+	.H_hN(H_hN),
+	.HIGH_OUT(HIGH_OUT),
+	.LOW_OUT(LOW_OUT),
+	.min_1(min_1),
+	.min_2(min_2),
+	.min_3(min_3),
+	.min_4(min_4),
+	.min_5(min_5),
+	.min_6(min_6),
+	.min_7(min_7),
+	.min_8(min_8),
+	.sec_1(sec_1),
+	.sec_2(sec_2),
+	.sec_3(sec_3),
+	.sec_4(sec_4),
+	.sec_5(sec_5),
+	.sec_6(sec_6),
+	.sec_7(sec_7),
+	.sec_8(sec_8),
+	.TEST(TEST),
+	.W_A(W_A),
+	.W_B(W_B),
+	.W_C(W_C),
+	.W_D(W_D),
+	.W_E(W_E),
+	.W_F(W_F),
+	.W_G(W_G),
+	.sampler_rx(sampler)
+);
+endmodule
+

@@ -1,0 +1,450 @@
+|clock
+sec_8 <= 74160:inst1.QD
+pin_name1 => 74160:inst1.CLK
+pin_name1 => 74160:inst.CLK
+pin_name1 => muxtwo:inst28.a
+pin_name1 => muxtwo:inst29.a
+pin_name1 => alarm:inst2.clk
+pin_name1 => muxtwo:inst30.a
+Key_Reset_Second => muxtwo:inst25.sl
+sec_7 <= 74160:inst1.QC
+sec_6 <= 74160:inst1.QB
+sec_5 <= 74160:inst1.QA
+sec_4 <= 74160:inst.QD
+sec_3 <= 74160:inst.QC
+sec_2 <= 74160:inst.QB
+sec_1 <= 74160:inst.QA
+min_8 <= 74160:inst5.QD
+Key_Set_Menutes => muxtwo:inst28.sl
+min_7 <= 74160:inst5.QC
+min_6 <= 74160:inst5.QB
+min_5 <= 74160:inst5.QA
+min_4 <= 74160:inst10.QD
+min_3 <= 74160:inst10.QC
+min_2 <= 74160:inst10.QB
+min_1 <= 74160:inst10.QA
+H_hA <= 7448:inst20.OA
+Key_SetHour => muxtwo:inst29.sl
+Key_24or12 => muxtwo:inst19.sl
+H_hB <= 7448:inst20.OB
+H_hC <= 7448:inst20.OC
+H_hD <= 7448:inst20.OD
+H_hE <= 7448:inst20.OE
+H_hF <= 7448:inst20.OF
+H_hG <= 7448:inst20.OG
+H_hH <= 7448:inst21.OA
+H_hI <= 7448:inst21.OB
+H_hJ <= 7448:inst21.OC
+H_hK <= 7448:inst21.OD
+H_hL <= 7448:inst21.OE
+H_hM <= 7448:inst21.OF
+H_hN <= 7448:inst21.OG
+Alarm_trigger <= alarm:inst2.alarm_trigger
+reset_alarm => muxtwo:inst31.sl
+sethour_l1 => alarm:inst2.set_hour_l1
+sethour_l2 => alarm:inst2.set_hour_l2
+sethour_l3 => alarm:inst2.set_hour_l3
+sethour_l4 => alarm:inst2.set_hour_l4
+S_M1 => alarm:inst2.set_minute_h1
+S_M2 => alarm:inst2.set_minute_h2
+S_M3 => alarm:inst2.set_minute_h3
+S_M4 => alarm:inst2.set_minute_h4
+W_A <= 7448:inst23.OA
+Key_SetWeek => muxtwo:inst30.sl
+W_B <= 7448:inst23.OB
+W_C <= 7448:inst23.OC
+W_D <= 7448:inst23.OD
+W_E <= 7448:inst23.OE
+W_F <= 7448:inst23.OF
+W_G <= 7448:inst23.OG
+High <= inst42.DB_MAX_OUTPUT_PORT_TYPE
+Low <= inst41.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|clock|74160:inst1
+RCO <= 45.DB_MAX_OUTPUT_PORT_TYPE
+ENT => 45.IN0
+ENT => 47.IN0
+ENT => 65.IN0
+CLRN => 6.ACLR
+CLRN => 9.ACLR
+CLRN => 8.ACLR
+CLRN => 7.ACLR
+CLK => 6.CLK
+CLK => 9.CLK
+CLK => 8.CLK
+CLK => 7.CLK
+LDN => 32.IN0
+LDN => 47.IN2
+LDN => 33.IN0
+LDN => 49.IN1
+LDN => 27.IN0
+LDN => 30.IN0
+ENP => 47.IN1
+ENP => 65.IN1
+A => 31.IN0
+D => 24.IN0
+C => 26.IN0
+B => 29.IN0
+QD <= 9.DB_MAX_OUTPUT_PORT_TYPE
+QC <= 8.DB_MAX_OUTPUT_PORT_TYPE
+QB <= 7.DB_MAX_OUTPUT_PORT_TYPE
+QA <= 6.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|clock|74160:inst
+RCO <= 45.DB_MAX_OUTPUT_PORT_TYPE
+ENT => 45.IN0
+ENT => 47.IN0
+ENT => 65.IN0
+CLRN => 6.ACLR
+CLRN => 9.ACLR
+CLRN => 8.ACLR
+CLRN => 7.ACLR
+CLK => 6.CLK
+CLK => 9.CLK
+CLK => 8.CLK
+CLK => 7.CLK
+LDN => 32.IN0
+LDN => 47.IN2
+LDN => 33.IN0
+LDN => 49.IN1
+LDN => 27.IN0
+LDN => 30.IN0
+ENP => 47.IN1
+ENP => 65.IN1
+A => 31.IN0
+D => 24.IN0
+C => 26.IN0
+B => 29.IN0
+QD <= 9.DB_MAX_OUTPUT_PORT_TYPE
+QC <= 8.DB_MAX_OUTPUT_PORT_TYPE
+QB <= 7.DB_MAX_OUTPUT_PORT_TYPE
+QA <= 6.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|clock|muxtwo:inst25
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+a => out.DATAB
+b => out.DATAA
+sl => out.OUTPUTSELECT
+
+
+|clock|74160:inst5
+RCO <= 45.DB_MAX_OUTPUT_PORT_TYPE
+ENT => 45.IN0
+ENT => 47.IN0
+ENT => 65.IN0
+CLRN => 6.ACLR
+CLRN => 9.ACLR
+CLRN => 8.ACLR
+CLRN => 7.ACLR
+CLK => 6.CLK
+CLK => 9.CLK
+CLK => 8.CLK
+CLK => 7.CLK
+LDN => 32.IN0
+LDN => 47.IN2
+LDN => 33.IN0
+LDN => 49.IN1
+LDN => 27.IN0
+LDN => 30.IN0
+ENP => 47.IN1
+ENP => 65.IN1
+A => 31.IN0
+D => 24.IN0
+C => 26.IN0
+B => 29.IN0
+QD <= 9.DB_MAX_OUTPUT_PORT_TYPE
+QC <= 8.DB_MAX_OUTPUT_PORT_TYPE
+QB <= 7.DB_MAX_OUTPUT_PORT_TYPE
+QA <= 6.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|clock|7404:inst11
+1 <= 4.DB_MAX_OUTPUT_PORT_TYPE
+2 => 4.IN0
+
+
+|clock|muxtwo:inst28
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+a => out.DATAB
+b => out.DATAA
+sl => out.OUTPUTSELECT
+
+
+|clock|74160:inst10
+RCO <= 45.DB_MAX_OUTPUT_PORT_TYPE
+ENT => 45.IN0
+ENT => 47.IN0
+ENT => 65.IN0
+CLRN => 6.ACLR
+CLRN => 9.ACLR
+CLRN => 8.ACLR
+CLRN => 7.ACLR
+CLK => 6.CLK
+CLK => 9.CLK
+CLK => 8.CLK
+CLK => 7.CLK
+LDN => 32.IN0
+LDN => 47.IN2
+LDN => 33.IN0
+LDN => 49.IN1
+LDN => 27.IN0
+LDN => 30.IN0
+ENP => 47.IN1
+ENP => 65.IN1
+A => 31.IN0
+D => 24.IN0
+C => 26.IN0
+B => 29.IN0
+QD <= 9.DB_MAX_OUTPUT_PORT_TYPE
+QC <= 8.DB_MAX_OUTPUT_PORT_TYPE
+QB <= 7.DB_MAX_OUTPUT_PORT_TYPE
+QA <= 6.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|clock|7448:inst20
+OA <= 69.DB_MAX_OUTPUT_PORT_TYPE
+B => 27.IN0
+LTN => 27.IN1
+LTN => 25.IN1
+LTN => 29.IN1
+LTN => 13.IN5
+LTN => 38.IN3
+BIN => 37.IN0
+C => 25.IN0
+D => 14.IN0
+A => 29.IN0
+RBIN => 15.IN0
+OB <= 68.DB_MAX_OUTPUT_PORT_TYPE
+OC <= 70.DB_MAX_OUTPUT_PORT_TYPE
+OD <= 67.DB_MAX_OUTPUT_PORT_TYPE
+RBON <= 13.DB_MAX_OUTPUT_PORT_TYPE
+OE <= 71.DB_MAX_OUTPUT_PORT_TYPE
+OF <= 66.DB_MAX_OUTPUT_PORT_TYPE
+OG <= 72.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|clock|74160:inst3
+RCO <= 45.DB_MAX_OUTPUT_PORT_TYPE
+ENT => 45.IN0
+ENT => 47.IN0
+ENT => 65.IN0
+CLRN => 6.ACLR
+CLRN => 9.ACLR
+CLRN => 8.ACLR
+CLRN => 7.ACLR
+CLK => 6.CLK
+CLK => 9.CLK
+CLK => 8.CLK
+CLK => 7.CLK
+LDN => 32.IN0
+LDN => 47.IN2
+LDN => 33.IN0
+LDN => 49.IN1
+LDN => 27.IN0
+LDN => 30.IN0
+ENP => 47.IN1
+ENP => 65.IN1
+A => 31.IN0
+D => 24.IN0
+C => 26.IN0
+B => 29.IN0
+QD <= 9.DB_MAX_OUTPUT_PORT_TYPE
+QC <= 8.DB_MAX_OUTPUT_PORT_TYPE
+QB <= 7.DB_MAX_OUTPUT_PORT_TYPE
+QA <= 6.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|clock|muxtwo:inst29
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+a => out.DATAB
+b => out.DATAA
+sl => out.OUTPUTSELECT
+
+
+|clock|7404:inst13
+1 <= 4.DB_MAX_OUTPUT_PORT_TYPE
+2 => 4.IN0
+
+
+|clock|74160:inst6
+RCO <= 45.DB_MAX_OUTPUT_PORT_TYPE
+ENT => 45.IN0
+ENT => 47.IN0
+ENT => 65.IN0
+CLRN => 6.ACLR
+CLRN => 9.ACLR
+CLRN => 8.ACLR
+CLRN => 7.ACLR
+CLK => 6.CLK
+CLK => 9.CLK
+CLK => 8.CLK
+CLK => 7.CLK
+LDN => 32.IN0
+LDN => 47.IN2
+LDN => 33.IN0
+LDN => 49.IN1
+LDN => 27.IN0
+LDN => 30.IN0
+ENP => 47.IN1
+ENP => 65.IN1
+A => 31.IN0
+D => 24.IN0
+C => 26.IN0
+B => 29.IN0
+QD <= 9.DB_MAX_OUTPUT_PORT_TYPE
+QC <= 8.DB_MAX_OUTPUT_PORT_TYPE
+QB <= 7.DB_MAX_OUTPUT_PORT_TYPE
+QA <= 6.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|clock|7410:inst15
+1 <= 5.DB_MAX_OUTPUT_PORT_TYPE
+4 => 5.IN0
+3 => 5.IN1
+2 => 5.IN2
+
+
+|clock|muxtwo:inst19
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+a => out.DATAB
+b => out.DATAA
+sl => out.OUTPUTSELECT
+
+
+|clock|7400:inst16
+1 <= 4.DB_MAX_OUTPUT_PORT_TYPE
+2 => 4.IN0
+3 => 4.IN1
+
+
+|clock|7448:inst21
+OA <= 69.DB_MAX_OUTPUT_PORT_TYPE
+B => 27.IN0
+LTN => 27.IN1
+LTN => 25.IN1
+LTN => 29.IN1
+LTN => 13.IN5
+LTN => 38.IN3
+BIN => 37.IN0
+C => 25.IN0
+D => 14.IN0
+A => 29.IN0
+RBIN => 15.IN0
+OB <= 68.DB_MAX_OUTPUT_PORT_TYPE
+OC <= 70.DB_MAX_OUTPUT_PORT_TYPE
+OD <= 67.DB_MAX_OUTPUT_PORT_TYPE
+RBON <= 13.DB_MAX_OUTPUT_PORT_TYPE
+OE <= 71.DB_MAX_OUTPUT_PORT_TYPE
+OF <= 66.DB_MAX_OUTPUT_PORT_TYPE
+OG <= 72.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|clock|alarm:inst2
+clk => counter[0].CLK
+clk => counter[1].CLK
+clk => counter[2].CLK
+clk => counter[3].CLK
+clk => alarm_trigger~reg0.CLK
+reset => counter[0].ACLR
+reset => counter[1].ACLR
+reset => counter[2].ACLR
+reset => counter[3].ACLR
+reset => alarm_trigger~reg0.ACLR
+set_hour_h1 => Equal0.IN3
+set_hour_h2 => Equal0.IN2
+set_hour_h3 => Equal0.IN1
+set_hour_h4 => Equal0.IN0
+set_hour_l1 => Equal2.IN3
+set_hour_l2 => Equal2.IN2
+set_hour_l3 => Equal2.IN1
+set_hour_l4 => Equal2.IN0
+set_minute_h1 => Equal1.IN3
+set_minute_h2 => Equal1.IN2
+set_minute_h3 => Equal1.IN1
+set_minute_h4 => Equal1.IN0
+set_minute_l1 => Equal3.IN3
+set_minute_l2 => Equal3.IN2
+set_minute_l3 => Equal3.IN1
+set_minute_l4 => Equal3.IN0
+hour_h1 => Equal0.IN7
+hour_h2 => Equal0.IN6
+hour_h3 => Equal0.IN5
+hour_h4 => Equal0.IN4
+hour_l1 => Equal2.IN7
+hour_l2 => Equal2.IN6
+hour_l3 => Equal2.IN5
+hour_l4 => Equal2.IN4
+minute_h1 => Equal1.IN7
+minute_h2 => Equal1.IN6
+minute_h3 => Equal1.IN5
+minute_h4 => Equal1.IN4
+minute_l1 => Equal3.IN7
+minute_l2 => Equal3.IN6
+minute_l3 => Equal3.IN5
+minute_l4 => Equal3.IN4
+alarm_trigger <= alarm_trigger~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|clock|muxtwo:inst31
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+a => out.DATAB
+b => out.DATAA
+sl => out.OUTPUTSELECT
+
+
+|clock|7448:inst23
+OA <= 69.DB_MAX_OUTPUT_PORT_TYPE
+B => 27.IN0
+LTN => 27.IN1
+LTN => 25.IN1
+LTN => 29.IN1
+LTN => 13.IN5
+LTN => 38.IN3
+BIN => 37.IN0
+C => 25.IN0
+D => 14.IN0
+A => 29.IN0
+RBIN => 15.IN0
+OB <= 68.DB_MAX_OUTPUT_PORT_TYPE
+OC <= 70.DB_MAX_OUTPUT_PORT_TYPE
+OD <= 67.DB_MAX_OUTPUT_PORT_TYPE
+RBON <= 13.DB_MAX_OUTPUT_PORT_TYPE
+OE <= 71.DB_MAX_OUTPUT_PORT_TYPE
+OF <= 66.DB_MAX_OUTPUT_PORT_TYPE
+OG <= 72.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|clock|week_counter:inst17
+clk => state~1.DATAIN
+reset => state~3.DATAIN
+QA <= QA.DB_MAX_OUTPUT_PORT_TYPE
+QB <= WideOr0.DB_MAX_OUTPUT_PORT_TYPE
+QC <= WideOr1.DB_MAX_OUTPUT_PORT_TYPE
+QD <= WideOr2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|clock|muxtwo:inst30
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+a => out.DATAB
+b => out.DATAA
+sl => out.OUTPUTSELECT
+
+
+|clock|7474:inst18
+1Q <= 9.DB_MAX_OUTPUT_PORT_TYPE
+1CLRN => 9.ACLR
+1CLK => 9.CLK
+1D => 9.DATAIN
+1PRN => 9.PRESET
+1QN <= 16.DB_MAX_OUTPUT_PORT_TYPE
+2Q <= 10.DB_MAX_OUTPUT_PORT_TYPE
+2CLRN => 10.ACLR
+2CLK => 10.CLK
+2D => 10.DATAIN
+2PRN => 10.PRESET
+2QN <= 15.DB_MAX_OUTPUT_PORT_TYPE
+
+

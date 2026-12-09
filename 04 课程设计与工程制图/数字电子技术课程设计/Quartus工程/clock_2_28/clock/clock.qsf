@@ -1,0 +1,136 @@
+# -------------------------------------------------------------------------- #
+#
+# Copyright (C) 1991-2013 Altera Corporation
+# Your use of Altera Corporation's design tools, logic functions 
+# and other software and tools, and its AMPP partner logic 
+# functions, and any output files from any of the foregoing 
+# (including device programming or simulation files), and any 
+# associated documentation or information are expressly subject 
+# to the terms and conditions of the Altera Program License 
+# Subscription Agreement, Altera MegaCore Function License 
+# Agreement, or other applicable license agreement, including, 
+# without limitation, that your use is for the sole purpose of 
+# programming logic devices manufactured by Altera and sold by 
+# Altera or its authorized distributors.  Please refer to the 
+# applicable agreement for further details.
+#
+# -------------------------------------------------------------------------- #
+#
+# Quartus II 64-Bit
+# Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Full Version
+# Date created = 12:43:21  February 24, 2025
+#
+# -------------------------------------------------------------------------- #
+#
+# Notes:
+#
+# 1) The default values for assignments are stored in the file:
+#		clock_assignment_defaults.qdf
+#    If this file doesn't exist, see file:
+#		assignment_defaults.qdf
+#
+# 2) Altera recommends that you do not modify this file. This
+#    file is updated automatically by the Quartus II software
+#    and any changes you make may be lost or overwritten.
+#
+# -------------------------------------------------------------------------- #
+
+
+set_global_assignment -name FAMILY "Cyclone IV E"
+set_global_assignment -name DEVICE EP4CE10E22C8
+set_global_assignment -name TOP_LEVEL_ENTITY clock
+set_global_assignment -name ORIGINAL_QUARTUS_VERSION "13.0 SP1"
+set_global_assignment -name PROJECT_CREATION_TIME_DATE "12:43:21  FEBRUARY 24, 2025"
+set_global_assignment -name LAST_QUARTUS_VERSION "13.0 SP1"
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files
+set_global_assignment -name MIN_CORE_JUNCTION_TEMP 0
+set_global_assignment -name MAX_CORE_JUNCTION_TEMP 85
+set_global_assignment -name ERROR_CHECK_FREQUENCY_DIVISOR 1
+set_global_assignment -name NOMINAL_CORE_SUPPLY_VOLTAGE 1.2V
+set_global_assignment -name EDA_SIMULATION_TOOL "ModelSim-Altera (Verilog)"
+set_global_assignment -name EDA_OUTPUT_DATA_FORMAT "VERILOG HDL" -section_id eda_simulation
+set_global_assignment -name BDF_FILE clock.bdf
+set_global_assignment -name STRATIX_DEVICE_IO_STANDARD "2.5 V"
+set_location_assignment PIN_106 -to pin_name1
+set_location_assignment PIN_110 -to sec_1
+set_location_assignment PIN_111 -to sec_2
+set_location_assignment PIN_112 -to sec_3
+set_location_assignment PIN_113 -to sec_4
+set_location_assignment PIN_114 -to sec_5
+set_location_assignment PIN_115 -to sec_6
+set_location_assignment PIN_120 -to sec_7
+set_location_assignment PIN_119 -to sec_8
+set_global_assignment -name CDF_FILE output_files/Chain1.cdf
+set_global_assignment -name VERILOG_FILE clock_with_alarm.v
+set_global_assignment -name EDA_TIME_SCALE "1 ps" -section_id eda_simulation
+set_global_assignment -name VERILOG_FILE week_counter.v
+set_global_assignment -name VECTOR_WAVEFORM_FILE simulation/week_conuter.vwf
+set_global_assignment -name VERILOG_FILE alarm.v
+set_global_assignment -name VERILOG_FILE muxtwo.v
+set_global_assignment -name VECTOR_WAVEFORM_FILE simulation/MUX.vwf
+set_global_assignment -name SIMULATION_MODE FUNCTIONAL
+set_global_assignment -name VECTOR_WAVEFORM_FILE simulation/alarm.vwf
+set_location_assignment PIN_105 -to Key_Reset_Second
+set_location_assignment PIN_143 -to H_hA
+set_location_assignment PIN_144 -to H_hB
+set_location_assignment PIN_141 -to H_hC
+set_location_assignment PIN_142 -to H_hD
+set_location_assignment PIN_137 -to H_hE
+set_location_assignment PIN_138 -to H_hF
+set_location_assignment PIN_135 -to H_hG
+set_location_assignment PIN_103 -to Key_SetHour
+set_location_assignment PIN_124 -to min_1
+set_location_assignment PIN_121 -to min_2
+set_location_assignment PIN_126 -to min_3
+set_location_assignment PIN_125 -to min_4
+set_location_assignment PIN_128 -to min_5
+set_location_assignment PIN_127 -to min_6
+set_location_assignment PIN_132 -to min_7
+set_location_assignment PIN_129 -to min_8
+set_location_assignment PIN_104 -to Key_Set_Menutes
+set_location_assignment PIN_100 -to Key_24or12
+set_location_assignment PIN_73 -to H_hH
+set_location_assignment PIN_74 -to H_hI
+set_location_assignment PIN_75 -to H_hJ
+set_location_assignment PIN_76 -to H_hK
+set_location_assignment PIN_77 -to H_hL
+set_location_assignment PIN_80 -to H_hM
+set_location_assignment PIN_83 -to H_hN
+set_global_assignment -name CDF_FILE output_files/Chain2.cdf
+set_location_assignment PIN_38 -to Alarm_trigger
+set_location_assignment PIN_99 -to Key_SetWeek
+set_location_assignment PIN_1 -to W_A
+set_location_assignment PIN_2 -to W_B
+set_location_assignment PIN_3 -to W_C
+set_location_assignment PIN_7 -to W_D
+set_location_assignment PIN_10 -to W_E
+set_location_assignment PIN_11 -to W_F
+set_location_assignment PIN_28 -to W_G
+set_global_assignment -name VECTOR_WAVEFORM_FILE simulation/second_count.vwf
+set_global_assignment -name VECTOR_WAVEFORM_FILE simulation/second.vwf
+set_global_assignment -name EDA_GENERATE_FUNCTIONAL_NETLIST ON -section_id eda_simulation
+set_global_assignment -name VERILOG_FILE frequency_multiplier.v
+set_global_assignment -name VECTOR_WAVEFORM_FILE simulation/frequenceWaveform.vwf
+set_global_assignment -name VECTOR_WAVEFORM_FILE simulation/frequence2.vwf
+set_global_assignment -name BDF_FILE frequence2.bdf
+set_global_assignment -name VECTOR_WAVEFORM_FILE Waveform.vwf
+set_global_assignment -name VECTOR_WAVEFORM_FILE simulation/Waveform1.vwf
+set_global_assignment -name INCREMENTAL_VECTOR_INPUT_SOURCE "E:/clock/simulation/Waveform1.vwf"
+set_location_assignment PIN_136 -to High
+set_location_assignment PIN_133 -to Low
+set_global_assignment -name BDF_FILE ../../../../../../Desktop/clock_2_28.bdf
+set_location_assignment PIN_98 -to reset_alarm
+set_location_assignment PIN_53 -to sethour_h1
+set_location_assignment PIN_55 -to sethour_l1
+set_location_assignment PIN_54 -to sethout_h2
+set_location_assignment PIN_58 -to sethour_l2
+set_location_assignment PIN_59 -to sethour_l3
+set_location_assignment PIN_60 -to sethour_l4
+set_location_assignment PIN_84 -to S_M1
+set_location_assignment PIN_85 -to S_M2
+set_location_assignment PIN_86 -to S_M3
+set_location_assignment PIN_87 -to S_M4
+set_global_assignment -name PARTITION_NETLIST_TYPE SOURCE -section_id Top
+set_global_assignment -name PARTITION_FITTER_PRESERVATION_LEVEL PLACEMENT_AND_ROUTING -section_id Top
+set_global_assignment -name PARTITION_COLOR 16764057 -section_id Top
+set_instance_assignment -name PARTITION_HIERARCHY root_partition -to | -section_id Top
